@@ -9,10 +9,9 @@
 
 **AI-Powered Lead Generation & Prioritization for 3D In-Vitro Model Business Development**
 
-[🚀 Live Demo](https://web-agent-for-leads.vercel.app/) • [📧 Contact](mailto:jayavarsanr@gmail.com) • [🎥 Video Demo](#)
+[🚀 Live Demo](https://web-agent-for-leads.vercel.app/) • [📧 Contact](mailto:jayavarsanr@gmail.com) • [🎥 Video Demo](https://www.loom.com/share/0bb1428835a84239874b6659c2e7b419)
 
-*Selection Assignment Submission (1000+ Applicants)*  
-**Submitted to**: akash@euprime.org | **Author**: Jayavarsan R
+
 
 </div>
 
@@ -609,8 +608,7 @@ Deal Size:            $150K-$300K annual
 ## 📞 Questions?
 
 📧 **Email**: jayavarsanr@gmail.com  
-🎥 **Demo Video**: [Link if available]  
-📝 **Full Documentation**: [Link to docs]
+🎥 **Demo Video**: [https://www.loom.com/share/0bb1428835a84239874b6659c2e7b419]  
 
 ---
 
